@@ -9,6 +9,7 @@ For instance; in order to send a symmetric encryption command to SIM card, the m
 
 ## Achieved Results
 Below figure shows the main deliverables of UPSC framework and their relations to each other.  Each deliverable embeds following technological innovations introduced by the project;
+
 1. A server side architecture which includes downloading of crypto algorithms and secure keys to SIM card without the knowledge of the GSM operator.
 
 2. A SIM card framework architecture where crypto algorithms can be called from terminal applications. Since the capabilities of SIM cards might differ, the registry application on the SIM card should have the capability to inform the terminal framework about the crypto functions that it can provide. 
