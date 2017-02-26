@@ -17,6 +17,4 @@ Below figure shows the main deliverables of UPSC framework and their relations t
 
 4. Enhancement of security mechanisms of E-services mostly in finance and authentication services.
 
-
-
 ![](https://upsc609.files.wordpress.com/2017/02/untitled.png)
