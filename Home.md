@@ -21,3 +21,8 @@ For instance; in order to send a symmetric encryption command to SIM card, the m
 
 
 ![](https://upsc609.files.wordpress.com/2017/02/untitled.png)
+
+## How to use UPSC API
+1. Go to Terminal framework and include jar_lib_upsc_api
+2. Download .cap file in SIMCard framework and install it on a SIM Card
+3. Embed terminal framework to your application software
