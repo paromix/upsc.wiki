@@ -1,2 +1,2 @@
 Welcome to the upsc wiki!
-![Deliverables](https://www.dropbox.com/s/drrhy62udwptcra/outputs.png?dl=0)
+![](https://upsc609.files.wordpress.com/2017/02/untitled.png)
